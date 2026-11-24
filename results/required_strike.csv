@@ -1,0 +1,7 @@
+yield_case,capex_m_per_mw,strike_for_9pct_equity_irr
+new-build (ERA5-based),2.4,89.09
+new-build (ERA5-based),3.0,112.09
+new-build (ERA5-based),3.6,134.99
+existing fleet record,2.4,112.32
+existing fleet record,3.0,139.31
+existing fleet record,3.6,166.26

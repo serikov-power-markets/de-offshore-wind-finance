@@ -1,0 +1,10 @@
+driver,equity_irr_low_case,equity_irr_high_case
+capex per MW -20% / +20%,0.0834,0.0393
+yield -10% / +10% (debt as sized),0.0416,0.0684
+baseload 2026 -20% / +20% (merchant tail),0.0433,0.066
+fixed price -10 / +10 EUR/MWh,0.0461,0.0671
+opex +20% / -20%,0.0471,0.0646
+debt margin +100 bp / -100 bp,0.0514,0.0608
+capture drift 0.4 pp / 0 per year,0.0501,0.0555
+tax rate 35% / 25%,0.0531,0.0579
+target DSCR 1.50 / 1.20,0.0548,0.0565
