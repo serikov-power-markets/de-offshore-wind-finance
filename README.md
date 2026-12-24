@@ -88,3 +88,5 @@ python scripts/make_docs.py   # README and memo from the results files
 pytest -q                     # 13 tests; the Excel parity test takes about 30 seconds
 ```
 Data come from the local cache of the de-weather-to-power project (SMARD, Bundesnetzagentur, CC BY 4.0; Energy-Charts, Fraunhofer ISE; ERA5 via Open-Meteo).
+
+Code: MIT licence. Data keep the licences of their sources.
